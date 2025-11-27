@@ -38,6 +38,11 @@
         }
     },
     "entity": {
+    "button": {
+      "ack_alarm": {
+        "name": "Accuser l'alarme"
+      }
+    },
         "binary_sensor": {
             "charging": {
                 "name": "En charge"

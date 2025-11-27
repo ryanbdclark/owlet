@@ -22,7 +22,12 @@ from homeassistant.helpers import device_registry as dr, entity_registry as er
 
 from . import async_init_integration
 
-PLATFORMS: list[Platform] = [Platform.BINARY_SENSOR, Platform.SENSOR]
+PLATFORMS: list[Platform] = [
+    Platform.BINARY_SENSOR,
+    Platform.SENSOR,
+    Platform.SWITCH,
+    Platform.BUTTON,
+]
 
 
 async def test_async_setup_entry(hass: HomeAssistant) -> None:
@@ -43,7 +48,7 @@ async def test_async_setup_entry(hass: HomeAssistant) -> None:
 
     entities = er.async_entries_for_device(entity_registry, device_entry.id)
 
-    assert len(entities) == 18
+    assert len(entities) == 19
 
     await entry.async_unload(hass)
 
