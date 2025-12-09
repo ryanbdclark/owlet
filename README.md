@@ -29,10 +29,6 @@ This integration provides the following entities:
 - Sensors - battery level, oxygen saturation, oxygen saturation 10 minute average, heart rate, battery time remaining, signal strength, and skin temperature.
 - Button - acknowledge/clear an active alarm without leaving Home Assistant.
 
-## Vendored library
-
-To support alarm acknowledgement functionality, this repository vendors `pyowletapi` version `2025.4.1` under `custom_components/owlet/pyowletapi`. Future updates to that upstream package should begin from this version.
-
 ## Options
 
 - Seconds between polling - Number of seconds between each call for data from the owlet cloud service, default is 5 seconds.
