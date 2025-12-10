@@ -27,6 +27,7 @@ This integration provides the following entities:
 
 - Binary sensors - charging status, high heart rate alert, low heart rate alert, high oxygen alert, low oxygen alert, low battery alert, lost power alert, sock diconnected alert, and sock status.
 - Sensors - battery level, oxygen saturation, oxygen saturation 10 minute average, heart rate, battery time remaining, signal strength, and skin temperature.
+- Button - acknowledge/clear an active alarm without leaving Home Assistant.
 
 ## Options
 

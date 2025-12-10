@@ -19,6 +19,10 @@ A custom component for the Owlet smart sock
 
 <!---->
 
+## Features
+
+- Dedicated Home Assistant button entity to acknowledge active Owlet Sock alarms.
+
 ---
 
 [commits-shield]: https://img.shields.io/github/commit-activity/w/ryanbdclark/owlet?style=for-the-badge

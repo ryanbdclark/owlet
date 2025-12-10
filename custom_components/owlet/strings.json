@@ -38,6 +38,11 @@
     }
   },
   "entity": {
+    "button": {
+      "ack_alarm": {
+        "name": "Acknowledge alarm"
+      }
+    },
     "binary_sensor": {
       "charging": {
         "name": "Charging"
